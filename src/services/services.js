@@ -9,7 +9,6 @@ class Service {
       await newRegister.save();
       return newRegister;
     } catch (error) {
-      // É uma boa prática lançar o erro para que o controller possa lidar com ele
       throw new Error(error.message);
     }
   }
